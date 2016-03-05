@@ -10,7 +10,7 @@
 |导入时间|inputDate|string|否|
 |文章URL|url|string|否|
 |文章标签|tags|string|否|
-|博主ID|id|int|否||
+|作者ID|id|int|否||
 ##例子
     {
     "code": 1, 
@@ -22,7 +22,7 @@
             "inputDate": "2015-01-12 00:00:00",
             "url": "http://www.csdn.net/xinyao/contolr",
             "tags": "hibernate, android",
-            "bloggerId": 1
+            "authorId": 1
             }" 
     }
 ##接口地址
@@ -46,7 +46,7 @@ http://xxxxx
 |------|-------|-------|---|---|
 |当前页码|page|int|否|>=1|
 |一页显示数量	|size|	int	|否	|
-|博主Id	|bloggerId|	int	|否	|
+|作者Id	|authorId|	int	|否	|
 ##接口地址
 http://192.168.220.41:8001/init/article/12?page=1&size=11
 ##测试地址
@@ -64,7 +64,7 @@ http://xxxxx
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
             "type": 1,
-            "bloggerId": 1
+            "authorId": 1
         }, 
         {
             "id": 2, 
@@ -74,7 +74,7 @@ http://xxxxx
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
             "type": 0,
-            "bloggerId": 1
+            "authorId": 1
         }
     ], 
     "total": 3, 
@@ -92,29 +92,26 @@ http://xxxxx
 |------|-------|-------|---|---|
 |状态码|code|int|否||
 |消息|msg|string|否||
-|data|data|list/map|否|两种类型一种list 一种map|
-|文章ID|id|int|可为null|此为主键。article.id|
-|标签|tags|string|否|
-|文章标题|title|string|否|
-|文章发布时间|titleDate|string|否|
-|导入时间|inputDate|string|否|
-|url|url|string|否|
-|类型|type|int|否|
-|博主ID|bloggerId|int|否|外键|
 |总共页数|total|int|否||
 |当前页码|page|int|否|>=1|
 |本页大小|size|int|否||
-###失败
-|参数名称|参数命名|参数类型|是否可空|备注|
-|------|-------|-------|---|---|
-|状态码|code|int|否||
-|消息|msg|string|否||
+|data|data|list|否|data下是一个list集合|
+|文章ID|id|int|可为null|data.文章ID 此为主键。article.id|
+|标签|tags|string|否|data.标签|
+|文章标题|title|string|否|data.文章标题|
+|文章发布时间|titleDate|string|否|data.文章发布时间|
+|导入时间|inputDate|string|否|data.导入时间|
+|url|url|string|否|data.url|
+|类型|type|int|否|data.类型|
+|作者ID|authorId|int|否|外键|data.作者ID|
+
 # 3.搜索博主列表文章
+描述：搜索功能根据某些字段查询对应的博主列表文章
 ##请求参数
 |参数名称|参数命名|参数类型|是否可空|备注|
 |------|-------|-------|---|---|
 |搜索|sea|string|否||
-|博主ID|bloggerId|int|否|
+|作者ID|authorId|int|否|
 ##接口地址
 http://192.168.220.41:8001/init/search?sea="提莫队长"&bloggerId=1
 ##测试地址
@@ -132,7 +129,7 @@ http://xxxxx
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
             "type": 1,
-            "bloggerId": 1
+            "authorId": 1
         }, 
         {
             "id": 2, 
@@ -142,22 +139,28 @@ http://xxxxx
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
             "type": 0,
-            "bloggerId": 1
+            "authorId": 1
         }
     ], 
     "total": 3, 
     "page": 1, 
     "size": 20
     }
-###无数据
-    {
-    "code": 0, 
-    "msg": "没有数据", 
-    }
-###失败
-    {
-    "code": -1, 
-    "msg": "操作失败", 
-    }
 ##结果集说明
-同2.查询博主列表文章 请参考
+###有数据
+|参数名称|参数命名|参数类型|是否可空|备注|
+|------|-------|-------|---|---|
+|状态码|code|int|否||
+|消息|msg|string|否||
+|总共页数|total|int|否||
+|当前页码|page|int|否|>=1|
+|本页大小|size|int|否||
+|data|data|list|否|data下是一个list集合|
+|文章ID|id|int|可为null|data.文章ID 此为主键。article.id|
+|标签|tags|string|否|data.标签|
+|文章标题|title|string|否|data.文章标题|
+|文章发布时间|titleDate|string|否|data.文章发布时间|
+|导入时间|inputDate|string|否|data.导入时间|
+|url|url|string|否|data.url|
+|类型|type|int|否|data.类型|
+|作者ID|authorId|int|否|外键|data.作者ID|
