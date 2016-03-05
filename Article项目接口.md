@@ -10,7 +10,7 @@
 |导入时间|inputDate|string|否|
 |文章URL|url|string|否|
 |文章标签|tags|string|否|
-|作者ID|id|int|否||
+|作者ID|authorId|string|否||
 ##例子
     {
     "code": 1, 
@@ -22,7 +22,7 @@
             "inputDate": "2015-01-12 00:00:00",
             "url": "http://www.csdn.net/xinyao/contolr",
             "tags": "hibernate, android",
-            "authorId": 1
+            "authorId": "dsfsdf4444"
             }" 
     }
 ##接口地址
@@ -46,7 +46,7 @@ http://xxxxx
 |------|-------|-------|---|---|
 |当前页码|page|int|否|>=1|
 |一页显示数量	|size|	int	|否	|
-|作者Id	|authorId|	int	|否	|
+|作者Id	|authorId|	string	|否	|
 ##接口地址
 http://192.168.220.41:8001/init/article/12?page=1&size=11
 ##测试地址
@@ -64,7 +64,7 @@ http://xxxxx
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
             "type": 1,
-            "authorId": 1
+            "authorId": "df32444"
         }, 
         {
             "id": 2, 
@@ -74,7 +74,7 @@ http://xxxxx
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
             "type": 0,
-            "authorId": 1
+            "authorId": "dsf34444"
         }
     ], 
     "total": 3, 
@@ -103,7 +103,7 @@ http://xxxxx
 |导入时间|inputDate|string|否|data.导入时间|
 |url|url|string|否|data.url|
 |类型|type|int|否|data.类型|
-|作者ID|authorId|int|否|外键|data.作者ID|
+|作者ID|authorId|string|否|外键|data.作者ID|
 
 # 3.搜索博主列表文章
 描述：搜索功能根据某些字段查询对应的博主列表文章
@@ -111,9 +111,9 @@ http://xxxxx
 |参数名称|参数命名|参数类型|是否可空|备注|
 |------|-------|-------|---|---|
 |搜索|sea|string|否||
-|作者ID|authorId|int|否|
+|作者ID|authorId|string|否|
 ##接口地址
-http://192.168.220.41:8001/init/search?sea="提莫队长"&bloggerId=1
+http://192.168.220.41:8001/init/search?sea="提莫队长"&authorId=1
 ##测试地址
 http://xxxxx
 ##返回结果
@@ -129,7 +129,7 @@ http://xxxxx
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
             "type": 1,
-            "authorId": 1
+            "authorId": "3dsf434"
         }, 
         {
             "id": 2, 
@@ -139,7 +139,7 @@ http://xxxxx
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
             "type": 0,
-            "authorId": 1
+            "authorId": "dfg43455"
         }
     ], 
     "total": 3, 
@@ -173,4 +173,4 @@ http://xxxxx
 |导入时间|inputDate|string|否|data.导入时间|
 |url|url|string|否|data.url|
 |类型|type|int|否|data.类型|
-|作者ID|authorId|int|否|外键|data.作者ID|
+|作者ID|authorId|string|否|外键|data.作者ID|
