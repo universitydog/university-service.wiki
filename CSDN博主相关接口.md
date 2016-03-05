@@ -62,5 +62,5 @@ http://xxxxx
 |积分|ponits|int|可为0|csdn积分，或者其它积分。后期如果有其它平台数据，此列可为0|
 |排名|rank|int|可为0|csdn排名|
 |被关注数|love|int|可为0|app端用户点击关注的数量，用于首页推荐数据的筛选|
-|创建时间|createtime|long|否|csdn排名|
+|创建时间|createtime|long|否||
 |头像|imgurl|int|否|头像url地址|
