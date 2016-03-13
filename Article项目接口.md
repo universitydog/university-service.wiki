@@ -6,7 +6,7 @@
 |------|-------|-------|---|---|
 |文章标题|title|string|否||
 |文章发布时间|titleDate|string|否|
-|类型|type|int|是|
+|类型|typeId|int|是|
 |导入时间|inputDate|string|否|
 |文章URL|url|string|否|
 |文章标签|tags|string|否|
@@ -15,7 +15,7 @@
     {
           "title": "hibernate core",
           "titleDate": "2015-12-12 00:00:00",
-          "type": 1,
+          "typeId": 1,
           "inputDate": "2015-01-12 00:00:00",
           "url": "http://www.csdn.net/xinyao/contolr",
           "tags": "hibernate, android",
