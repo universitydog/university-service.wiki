@@ -13,17 +13,13 @@
 |作者ID|authorId|string|否||
 ##例子
     {
-    "code": 1, 
-    "msg": "success",
-    "data":"{
-            "title": "hibernate core",
-            "titleDate": "2015-12-12 00:00:00",
-            "type": 1,
-            "inputDate": "2015-01-12 00:00:00",
-            "url": "http://www.csdn.net/xinyao/contolr",
-            "tags": "hibernate, android",
-            "authorId": "dsfsdf4444"
-            }" 
+          "title": "hibernate core",
+          "titleDate": "2015-12-12 00:00:00",
+          "type": 1,
+          "inputDate": "2015-01-12 00:00:00",
+          "url": "http://www.csdn.net/xinyao/contolr",
+          "tags": "hibernate, android",
+          "authorId": "dsfsdf4444"
     }
 ##接口地址
 http://192.168.220.41:8001/init/article
