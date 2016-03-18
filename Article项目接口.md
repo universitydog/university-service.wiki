@@ -59,7 +59,7 @@ http://xxxxx
             "titleDate": "2015-12-12 00:00:00", 
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
-            "type": 1,
+            "typeId": 1,
             "authorId": "df32444"
         }, 
         {
@@ -69,7 +69,7 @@ http://xxxxx
             "titleDate": "2015-02-12 00:00:00", 
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
-            "type": 0,
+            "typeId": 0,
             "authorId": "dsf34444"
         }
     ], 
@@ -98,7 +98,7 @@ http://xxxxx
 |文章发布时间|titleDate|string|否|data.文章发布时间|
 |导入时间|inputDate|string|否|data.导入时间|
 |url|url|string|否|data.url|
-|类型|type|int|否|data.类型|
+|类型|typeId|int|否|data.类型|
 |作者ID|authorId|string|否|外键|data.作者ID|
 
 # 3.搜索博主列表文章
@@ -124,7 +124,7 @@ http://xxxxx
             "titleDate": "2015-12-12 00:00:00", 
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
-            "type": 1,
+            "typeId": 1,
             "authorId": "3dsf434"
         }, 
         {
@@ -134,7 +134,7 @@ http://xxxxx
             "titleDate": "2015-02-12 00:00:00", 
             "inputDate": "2015-01-21 00:00:00", 
             "url": "http://blog.csdn.net/chensheng913/article/details/35611", 
-            "type": 0,
+            "typeId": 0,
             "authorId": "dfg43455"
         }
     ], 
@@ -168,5 +168,5 @@ http://xxxxx
 |文章发布时间|titleDate|string|否|data.文章发布时间|
 |导入时间|inputDate|string|否|data.导入时间|
 |url|url|string|否|data.url|
-|类型|type|int|否|data.类型|
+|类型|typeId|int|否|data.类型|
 |作者ID|authorId|string|否|外键|data.作者ID|
