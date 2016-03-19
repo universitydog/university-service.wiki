@@ -107,9 +107,11 @@ http://xxxxx
 |参数名称|参数命名|参数类型|是否可空|备注|
 |------|-------|-------|---|---|
 |搜索|sea|string|否||
+|当前页码|page|int|否|>=1|
+|一页显示数量|size|int|否|
 |作者ID|authorId|string|否|
 ##接口地址
-http://192.168.220.41:8001/init/search?sea="提莫队长"&authorId=1
+http://192.168.220.41:8001/init/search?sea="提莫队长"&authorId=1&page=1&size=20
 ##测试地址
 http://xxxxx
 ##返回结果
