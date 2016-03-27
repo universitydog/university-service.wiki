@@ -22,7 +22,7 @@
           "authorId": "dsfsdf4444"
     }
 ##接口地址
-http://192.168.220.41:8001/article
+http://192.168.0.101:8001/article
 ##测试地址
 http://xxxxx
 ##返回结果
@@ -44,7 +44,7 @@ http://xxxxx
 |一页显示数量	|size|	int	|否	|
 |作者Id	|authorId|	string	|否	|
 ##接口地址
-http://192.168.220.41:8001/article/FeeLang?page=1&size=11
+http://192.168.0.101:8001/article/FeeLang?page=1&size=11
 ##测试地址
 http://xxxxx
 ##返回结果
@@ -111,7 +111,7 @@ http://xxxxx
 |一页显示数量|size|int|否|
 |作者ID|authorId|string|否|
 ##接口地址
-http://192.168.220.41:8001/article/FeeLang/search?sea="提莫队长"&page=1&size=20
+http://192.168.0.101:8001/article/FeeLang/search?sea="提莫队长"&page=1&size=20
 ##测试地址
 http://xxxxx
 ##返回结果
