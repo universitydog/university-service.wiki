@@ -111,7 +111,7 @@ http://15959lq147.51mypc.cn/****
 |一页显示数量|size|int|否|
 |作者ID|authorId|string|否|
 ##接口地址
-http://15959lq147.51mypc.cn/article/FeeLang/search?sea="提莫队长"&page=1&size=20
+http://15959lq147.51mypc.cn/v1/article/search?sea=提莫队长&authorId=FeeLang&page=1&size=20
 ##测试地址
 http://15959lq147.51mypc.cn/***
 ##返回结果
