@@ -44,7 +44,7 @@ http://15959lq147.51mypc.cn/article
 |一页显示数量	|size|	int	|否	|
 |作者Id	|authorId|	string	|否	|
 ##接口地址
-http://15959lq147.51mypc.cn/article/FeeLang?page=1&size=11
+http://15959lq147.51mypc.cn/v1/article?authorId=Fank&page=1&size=11
 ##测试地址
 http://15959lq147.51mypc.cn/****
 ##返回结果
