@@ -110,8 +110,22 @@ http://15959lq147.51mypc.cn/****
 |当前页码|page|int|否|>=1|
 |一页显示数量|size|int|否|
 |作者ID|authorId|string|否|
+
+##请求类型
+POST
+
+##请求JSON
+```
+{
+  "sea":"小明",
+  "authorId":"xiaoming",
+  "page":"1",
+  "size":"20"
+}
+```
+
 ##接口地址
-http://15959lq147.51mypc.cn/v1/article/search?sea=提莫队长&authorId=FeeLang&page=1&size=20
+http://15959lq147.51mypc.cn/v1/article/search
 ##测试地址
 http://15959lq147.51mypc.cn/***
 ##返回结果
